@@ -1,0 +1,147 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #4689e1, #083b78, #5aa1f3);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  transition: all 0.3s ease;
+}
+
+/* APP CONTAINER */
+.app {
+  background: #adc1dc;
+  width: 350px;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(35, 55, 233, 0.2);
+}
+
+/* HEADER */
+header {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-bottom: 15px;
+}
+
+.topo{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#usuario{
+  font-size: 14px;
+  color: #111bcc;
+}
+
+header h1 {
+  font-size: 20px;
+}
+
+/* INPUT */
+.input-area {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #2e6ba8;
+}
+
+/* BOTÕES */
+button {
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* BOTÃO ADD */
+#btnAdicionar {
+  background: #e0d5e9;
+  color: rgb(79, 15, 162);
+}
+
+/* FILTROS */
+.filtros {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.filtros button {
+  flex: 1;
+  margin: 2px;
+  background: #316bc9;
+}
+
+/* LISTA */
+li {
+  background: #2765c8;
+  padding: 10px;
+  margin-bottom: 8px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+}
+
+/* CONCLUÍDA */
+li.concluida span{
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+/* BOTÕES */
+.acoes button {
+  margin-left: 5px;
+  background: transparent;
+}
+
+/* DARK MODE */
+body.dark {
+  background: linear-gradient(135deg, #daddeb, #9d9de7, #a387f0);
+}
+
+body.dark .app {
+  background: #e5e5eb;
+  color: rgb(142, 117, 232);
+}
+
+body.dark li {
+  background:  #b9b9eb;
+}
+
+body.dark input {
+  background: #b9b9eb;
+  color: rgb(142, 117, 232)
+
+}
+
+body.dark .filtros button {
+  background:  #b9b9eb;
+  color: rgb(142, 117, 232)
+}
+
+/* BOTÃO REMOVER */
+.btn-apagar{
+  background: #eae7ed;
+  color:rgb(41, 10, 155);
+  border: none;
+  padding: 5px;
+  cursor: pointer;
+  margin-top: 0px;
+}
